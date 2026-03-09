@@ -1,0 +1,128 @@
+{
+  "projectType": "framework",
+  "projectName": "React Native Template",
+  "projectDescription": "Production-ready React Native boilerplate with TypeScript, navigation, state management, monitoring, and CI/CD pipelines.",
+  "theme": "palm",
+  "primaryColor": "#61DAFB",
+  "lightColor": "#90E5FC",
+  "darkColor": "#21A0C2",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Setup",
+            "pages": [
+              "setup/installation",
+              "setup/environment",
+              "setup/troubleshooting"
+            ]
+          },
+          {
+            "group": "Architecture",
+            "pages": [
+              "architecture/overview",
+              "architecture/project-structure",
+              "architecture/navigation",
+              "architecture/state-management",
+              "architecture/data-flow"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/adding-features",
+              "guides/customization",
+              "guides/forms",
+              "guides/api-integration",
+              "guides/internationalization",
+              "guides/logging"
+            ]
+          },
+          {
+            "group": "Components",
+            "pages": [
+              "components/overview",
+              "components/typography",
+              "components/buttons",
+              "components/inputs",
+              "components/cards",
+              "components/modals",
+              "components/form-controls"
+            ]
+          },
+          {
+            "group": "CI/CD",
+            "pages": [
+              "cicd/overview",
+              "cicd/continuous-integration",
+              "cicd/continuous-deployment",
+              "cicd/release-process",
+              "cicd/automation"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Services",
+            "pages": [
+              "api/services/api-client",
+              "api/services/auth-service",
+              "api/services/logger-service"
+            ]
+          },
+          {
+            "group": "Contexts",
+            "pages": [
+              "api/contexts/auth-context",
+              "api/contexts/account-context",
+              "api/contexts/task-context"
+            ]
+          },
+          {
+            "group": "Utilities",
+            "pages": [
+              "api/utilities/hooks",
+              "api/utilities/helpers"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "TypeScript-first development with strict type checking",
+    "React Navigation with stack and tab navigation patterns",
+    "Context-based state management architecture",
+    "Formik and Yup for form handling and validation",
+    "Datadog monitoring and logging integration",
+    "Native Base UI component library",
+    "Internationalization (i18n) support",
+    "Comprehensive CI/CD pipelines with GitHub Actions",
+    "Fastlane automation for iOS and Android builds",
+    "Docker support for containerized development",
+    "Jest testing setup with coverage reporting",
+    "ESLint and Prettier for code quality"
+  ],
+  "publicApiSurface": [
+    "src/components - Reusable UI components (Button, Input, Card, Modal, Typography)",
+    "src/contexts - State management contexts (AuthContext, AccountContext, TaskContext)",
+    "src/services - API client and domain services",
+    "src/navigators - Navigation configuration",
+    "src/utils - Custom hooks and utility functions",
+    "src/logger - Logging abstraction (console/Datadog)",
+    "src/translations - i18n resources",
+    "src/types - TypeScript type definitions"
+  ]
+}
